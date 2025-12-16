@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bullet Journal Tracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Inter:wght@400;600&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Merriweather', 'serif'],
+              hand: ['Patrick Hand', 'cursive'],
+            },
+            colors: {
+              paper: '#fdfbf7',
+              ink: '#2d2a2e',
+              'ink-light': '#5e5a60',
+              accent: '#d97706', 
+            },
+            boxShadow: {
+              'book': '0 20px 30px -10px rgba(0, 0, 0, 0.2), 0 0 10px rgba(0,0,0,0.05)',
+              'book-dark': '0 20px 30px -10px rgba(0, 0, 0, 0.5), 0 0 10px rgba(0,0,0,0.2)',
+              'spine': 'inset 20px 0 30px -10px rgba(0,0,0,0.1)',
+              'spine-dark': 'inset 20px 0 30px -10px rgba(0,0,0,0.3)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbar for a cleaner look */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #d6d3d1;
+        border-radius: 4px;
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background: #44403c;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #a8a29e;
+      }
+      .dark ::-webkit-scrollbar-thumb:hover {
+        background: #57534e;
+      }
+
+      /* Flip Animation Classes */
+      .page-enter {
+        opacity: 0;
+        transform: rotateY(-10deg) translateX(20px);
+      }
+      .page-enter-active {
+        opacity: 1;
+        transform: rotateY(0) translateX(0);
+        transition: opacity 300ms, transform 300ms ease-out;
+      }
+      .page-exit {
+        opacity: 1;
+        transform: rotateY(0) translateX(0);
+      }
+      .page-exit-active {
+        opacity: 0;
+        transform: rotateY(10deg) translateX(-20px);
+        transition: opacity 300ms, transform 300ms ease-in;
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/rabit/assets/index-Cxsv9T7_.js"></script>
+</head>
+  <body class="bg-stone-200 dark:bg-stone-950 text-ink dark:text-stone-200 antialiased h-screen overflow-hidden selection:bg-orange-200 dark:selection:bg-orange-900">
+    <div id="root" class="h-full w-full flex items-center justify-center"></div>
+</body>
+</html>
